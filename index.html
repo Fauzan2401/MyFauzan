@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fauzan Azhima | DKV Portfolio</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Playfair+Display:ital,wght@0,600;1,600&display=swap"
+        rel="stylesheet">
+    <link rel="icon" type="image/png" href="Logo Browser.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Background Blobs -->
+    <div class="bg-wrapper">
+        <div class="bg-shape shape-1"></div>
+        <div class="bg-shape shape-2"></div>
+        <div class="bg-shape shape-3"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#home" class="logo">Fauzan Azhima<span>.</span></a>
+        <div class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        <div class="nav-right" id="nav-right">
+            <ul class="nav-links">
+                <li><a href="#home" data-i18n="nav_home">Home</a></li>
+                <li><a href="#skills" data-i18n="nav_skills">Skills</a></li>
+                <li><a href="#portfolio" data-i18n="nav_works">Works</a></li>
+                <li><a href="#contact" data-i18n="nav_contact">Contact</a></li>
+            </ul>
+            <button id="lang-toggle" class="lang-btn">
+                <span class="active">ID</span> | <span>EN</span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home">
+        <div class="hero-content">
+            <p class="greeting" data-i18n="hero_hello">Halo, saya</p>
+            <h1 class="glitch" data-text="Fauzan Azhima">Fauzan Azhima</h1>
+            <h2 class="role">Visual Communication <br> <span class="highlight">Designer.</span></h2>
+            <p class="desc" data-i18n="hero_desc">Siswa DKV yang gemar mempelajari desain grafis, fotografi, dan video editing. Terkadang saya membuat video konten ketika memiliki waktu luang.</p>
+            <div class="cta-buttons">
+                <a href="#portfolio" class="btn primary" data-i18n="hero_btn_work">Lihat Karya</a>
+                <a href="#contact" class="btn secondary" data-i18n="hero_btn_contact">Ngobrol Yuk</a>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="art-frame">
+                <img src="Profile Ojan.jpeg" alt="Foto Ojan" class="profile-photo">
+            </div>
+        </div>
+    </header>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <h2 class="section-title"><span data-i18n="skills_title_1">Fokus</span> <span class="highlight"
+                data-i18n="skills_title_2">Utama</span></h2>
+        <div class="skills-grid">
+            <div class="skill-card">
+                <div class="tag">[ 01 ]</div>
+                <h3>Graphic Design</h3>
+                <p data-i18n="skill_1_desc">Merancang identitas visual, media promosi, dan tata letak untuk kebutuhan cetak maupun digital.</p>
+            </div>
+            <div class="skill-card">
+                <div class="tag">[ 02 ]</div>
+                <h3>Fotografi</h3>
+                <p data-i18n="skill_2_desc">Menghasilkan karya fotografi yang mengutamakan komposisi, pencahayaan, dan penyampaian cerita visual.</p>
+            </div>
+            <div class="skill-card">
+                <div class="tag">[ 03 ]</div>
+                <h3>UI/UX Design</h3>
+                <p data-i18n="skill_3_desc">Merancang antarmuka dan pengalaman pengguna yang intuitif, fungsional, dan berorientasi pada kebutuhan pengguna.</p>
+            </div>
+            <div class="skill-card">
+                <div class="tag">[ 04 ]</div>
+                <h3>Video Editing</h3>
+                <p data-i18n="skill_4_desc">Menyunting video dengan memperhatikan alur, ritme, warna, dan kualitas visual untuk menghasilkan konten yang menarik.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio">
+        <h2 class="section-title"><span data-i18n="port_title_1">Arsip</span> <span class="highlight"
+                data-i18n="port_title_2">Karya</span></h2>
+        <div class="portfolio-grid">
+            <!-- Project 1 -->
+            <div class="project-card span-2">
+                <div class="project-img mix-1">
+                    <div class="project-overlay">
+                        <a href="https://drive.google.com/folderview?id=1n-dR9Jvfq3adBMrbOl7XlpOZBjLrbzYx"
+                            target="_blank" class="btn-figma">
+                            <svg width="16" height="16" viewBox="0 0 38 57" fill="currentColor">
+                                <path d="M19 28.5a9.5 9.5 0 1 1 19 0 9.5 9.5 0 0 1-19 0z" />
+                                <path d="M0 47.5A9.5 9.5 0 0 1 9.5 38H19v9.5a9.5 9.5 0 0 1-19 0z" />
+                                <path d="M19 0v19h9.5a9.5 9.5 0 0 0 0-19H19z" />
+                                <path d="M0 9.5A9.5 9.5 0 0 0 9.5 19H19V0H9.5A9.5 9.5 0 0 0 0 9.5z" />
+                                <path d="M0 28.5A9.5 9.5 0 0 0 9.5 38H19V19H9.5A9.5 9.5 0 0 0 0 28.5z" />
+                            </svg>
+                            Buka di PDF
+                        </a>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <h3>Brand Identity: Kebayang Kopi</h3>
+                    <p data-i18n="port_1_desc">Eksplorasi filosofi Logo</p>
+                </div>
+            </div>
+            <!-- Project 2 -->
+            <div class="project-card">
+                <div class="project-img mix-2">
+                    <div class="project-overlay">
+                        <a href="https://www.figma.com/design/bzGdiOASoXuP0uNkaHgOKo/Untitled" target="_blank" class="btn-figma">
+                            <svg width="16" height="16" viewBox="0 0 38 57" fill="currentColor">
+                                <path d="M19 28.5a9.5 9.5 0 1 1 19 0 9.5 9.5 0 0 1-19 0z" />
+                                <path d="M0 47.5A9.5 9.5 0 0 1 9.5 38H19v9.5a9.5 9.5 0 0 1-19 0z" />
+                                <path d="M19 0v19h9.5a9.5 9.5 0 0 0 0-19H19z" />
+                                <path d="M0 9.5A9.5 9.5 0 0 0 9.5 19H19V0H9.5A9.5 9.5 0 0 0 0 9.5z" />
+                                <path d="M0 28.5A9.5 9.5 0 0 0 9.5 38H19V19H9.5A9.5 9.5 0 0 0 0 28.5z" />
+                            </svg>
+                            Buka di Figma
+                        </a>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <h3>Kebayang Kopi UI/UX</h3>
+                    <p data-i18n="port_2_desc">Eksplorasi UI/UX</p>
+                </div>
+            </div>
+            <!-- Project 3 -->
+            <div class="project-card">
+                <div class="project-img mix-3">
+                    <div class="project-overlay">
+                        <a href="https://www.figma.com/design/tzAG7An80VAZfLuORorAex/PROJEK-PKK" target="_blank" class="btn-figma">
+                            <svg width="16" height="16" viewBox="0 0 38 57" fill="currentColor">
+                                <path d="M19 28.5a9.5 9.5 0 1 1 19 0 9.5 9.5 0 0 1-19 0z" />
+                                <path d="M0 47.5A9.5 9.5 0 0 1 9.5 38H19v9.5a9.5 9.5 0 0 1-19 0z" />
+                                <path d="M19 0v19h9.5a9.5 9.5 0 0 0 0-19H19z" />
+                                <path d="M0 9.5A9.5 9.5 0 0 0 9.5 19H19V0H9.5A9.5 9.5 0 0 0 0 9.5z" />
+                                <path d="M0 28.5A9.5 9.5 0 0 0 9.5 38H19V19H9.5A9.5 9.5 0 0 0 0 28.5z" />
+                            </svg>
+                            Buka di Figma
+                        </a>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <h3>Produk Kreatif</h3>
+                    <p data-i18n="port_3_desc">Eksplorasi Produk Kreatif</p>
+                </div>
+            </div>
+            <!-- Project 4 -->
+            <div class="project-card span-2">
+                <div class="project-img mix-4">
+                    <div class="project-overlay">
+                        <a href="https://drive.google.com/folderview?id=1jSRzkRePuWfiyjj1KXvlX9HE9QfW2qvS" target="_blank" class="btn-figma">
+                            <svg width="16" height="16" viewBox="0 0 38 57" fill="currentColor">
+                                <path d="M19 28.5a9.5 9.5 0 1 1 19 0 9.5 9.5 0 0 1-19 0z" />
+                                <path d="M0 47.5A9.5 9.5 0 0 1 9.5 38H19v9.5a9.5 9.5 0 0 1-19 0z" />
+                                <path d="M19 0v19h9.5a9.5 9.5 0 0 0 0-19H19z" />
+                                <path d="M0 9.5A9.5 9.5 0 0 0 9.5 19H19V0H9.5A9.5 9.5 0 0 0 0 9.5z" />
+                                <path d="M0 28.5A9.5 9.5 0 0 0 9.5 38H19V19H9.5A9.5 9.5 0 0 0 0 28.5z" />
+                            </svg>
+                            Buka di GDrive
+                        </a>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <h3>Fotografi</h3>
+                    <p data-i18n="port_4_desc">Eksplorasi Fotografi</p>
+                </div>
+            </div>
+
+            <div class="project-card span-2">
+                <div class="project-img mix-5">
+                    <div class="project-overlay">
+                        <a href="https://drive.google.com/folderview?id=1mbnqV8tOIxdlsaOCQBg8vjt3QiZuN92B" target="_blank" class="btn-figma">
+                            <svg width="16" height="16" viewBox="0 0 38 57" fill="currentColor">
+                                <path d="M19 28.5a9.5 9.5 0 1 1 19 0 9.5 9.5 0 0 1-19 0z" />
+                                <path d="M0 47.5A9.5 9.5 0 0 1 9.5 38H19v9.5a9.5 9.5 0 0 1-19 0z" />
+                                <path d="M19 0v19h9.5a9.5 9.5 0 0 0 0-19H19z" />
+                                <path d="M0 9.5A9.5 9.5 0 0 0 9.5 19H19V0H9.5A9.5 9.5 0 0 0 0 9.5z" />
+                                <path d="M0 28.5A9.5 9.5 0 0 0 9.5 38H19V19H9.5A9.5 9.5 0 0 0 0 28.5z" />
+                            </svg>
+                            <span data-i18n="port_5_btn">Buka di Gdrive</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <h3>Videografi</h3>
+                    <p data-i18n="port_5_desc">Eksplorasi videografi dan editing visual</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="contact-box glass">
+            <h2><span data-i18n="contact_title_1">Tertarik</span> <span class="highlight"
+                    data-i18n="contact_title_2">Kolab?</span></h2>
+            <p data-i18n="contact_desc">Kalau ada project seru atau sekadar mau nanya-nanya soal karya saya, bisa
+                langsung
+                aja ke link di bawah.</p>
+            <div class="social-links">
+                <a href="https://wa.me/6285960198603" target="_blank" class="btn primary">
+                    <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                        <path
+                            d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" />
+                    </svg>
+                    <span data-i18n="contact_wa">WhatsApp</span>
+                </a>
+                <a href="https://mail.google.com/mail/?view=cm&fs=1&to=storeefanzzstore@gmail.com" target="_blank"
+                    class="btn secondary">
+                    <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                        <path
+                            d="M2.003 5.884L10 9.882l-.002-4.004C9.998 4.84 9.173 4 8.14 4h-4.28C2.827 4 2.003 4.84 2.003 5.884zM12 9.882l7.997-3.998C19.997 4.84 19.172 4 18.14 4h-4.28c-1.033 0-1.858.84-1.86 1.878v4.004zM2.003 8.116V18.12c0 1.037.824 1.88 1.857 1.88h16.28c1.033 0 1.857-.843 1.857-1.88V8.116l-10 5.002-10-5.002z" />
+                    </svg>
+                    <span data-i18n="contact_email_btn">Email</span>
+                </a>
+                <a href="https://www.instagram.com/nottyourzann?igsh=MWlsZnNqM25oZzdtbg==" target="_blank"
+                    class="btn secondary">
+                    <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                        <path
+                            d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" />
+                    </svg>
+                    <span data-i18n="contact_ig">Instagram</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Fauzan Azhima. <span data-i18n="footer">Dibuat dengan penuh semangat dan asupan kopi yang berlebihan oleh seorang siswa desain.</span></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
